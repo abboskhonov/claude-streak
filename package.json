@@ -1,0 +1,29 @@
+{
+  "name": "claude-streak",
+  "version": "0.0.1",
+  "description": "A Bun terminal contribution chart for Claude Code session usage data",
+  "main": "src/index.ts",
+  "bin": {
+    "claude-streak": "src/index.ts"
+  },
+  "files": [
+    "src/index.ts"
+  ],
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "dashboard",
+    "streak",
+    "heatmap",
+    "cli",
+    "bun"
+  ],
+  "license": "MIT",
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
